@@ -1,5 +1,7 @@
 # LDA-topic-modeling
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24950414.svg)](https://doi.org/10.5281/zenodo.24950414)
+
 Latent Dirichlet Allocation (LDA) topic model used to surface audience discourse themes in the pilot analysis for:
 
 > Gautreaux, R. J. (forthcoming). Parasocial shielding: A computational analysis of audience defense in celebrity controversy. In *Para-Social Media: A New Era of Parasocial Interaction and Media Evolution*. Lexington Books.
@@ -33,7 +35,9 @@ The posts analyzed in the chapter are not included here, because platform terms 
 
 ## Citation
 
-See `CITATION.cff` (GitHub's "Cite this repository" button), or cite the chapter above.
+Gautreaux, R. J. (2026). *LDA-topic-modeling: Topic model for audience discourse themes* (Version 1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24950414
+
+GitHub's "Cite this repository" button gives other formats.
 
 ## License
 
