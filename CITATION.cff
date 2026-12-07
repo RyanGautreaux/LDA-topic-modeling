@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "LDA-topic-modeling: Topic model for audience discourse themes"
+authors:
+  - family-names: Gautreaux
+    given-names: Ryan J.
+    orcid: "https://orcid.org/0000-0002-2804-4668"
+repository-code: "https://github.com/RyanGautreaux/LDA-topic-modeling"
+license: MIT
+version: 1.0.0
+date-released: 2026-12-07
+keywords:
+  - topic modeling
+  - latent Dirichlet allocation
+  - audience discourse
+  - computational text analysis
