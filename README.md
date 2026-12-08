@@ -1,6 +1,6 @@
 # LDA-topic-modeling
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24950414.svg)](https://doi.org/10.5281/zenodo.24950414)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24950413.svg)](https://doi.org/10.5281/zenodo.24950413)
 
 Latent Dirichlet Allocation (LDA) topic model used to surface audience discourse themes in the pilot analysis for:
 
@@ -33,9 +33,19 @@ The posts analyzed in the chapter are not included here, because platform terms 
 
 - [Detecting-PSI](https://github.com/RyanGautreaux/Detecting-PSI): lexicon-based detection of parasocial, fandom, and shielding cues, used in the same chapter.
 
+## Acknowledgments
+
+This script was inspired by Dr. Dror Walter's work on topic modeling in communication research, especially the ANTMN approach to news frame analysis (Walter & Ophir, 2019). It is an independent Python implementation and does not reuse ANTMN code.
+
+## References
+
+- Blei, D. M., Ng, A. Y., & Jordan, M. I. (2003). Latent Dirichlet allocation. *Journal of Machine Learning Research, 3*, 993–1022. https://www.jmlr.org/papers/v3/blei03a.html
+- Pedregosa, F., Varoquaux, G., Gramfort, A., Michel, V., Thirion, B., Grisel, O., Blondel, M., Prettenhofer, P., Weiss, R., Dubourg, V., Vanderplas, J., Passos, A., Cournapeau, D., Brucher, M., Perrot, M., & Duchesnay, É. (2011). Scikit-learn: Machine learning in Python. *Journal of Machine Learning Research, 12*, 2825–2830. https://jmlr.org/papers/v12/pedregosa11a.html
+- Walter, D., & Ophir, Y. (2019). News frame analysis: An inductive mixed-method computational approach. *Communication Methods and Measures, 13*(4), 248–266. https://doi.org/10.1080/19312458.2019.1639145
+
 ## Citation
 
-Gautreaux, R. J. (2026). *LDA-topic-modeling: Topic model for audience discourse themes* (Version 1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24950414
+Gautreaux, R. J. (2026). *LDA-topic-modeling: Topic model for audience discourse themes* [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24950413
 
 GitHub's "Cite this repository" button gives other formats.
 
