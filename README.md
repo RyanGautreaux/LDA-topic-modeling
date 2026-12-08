@@ -35,7 +35,7 @@ The posts analyzed in the chapter are not included here, because platform terms 
 
 ## Acknowledgments
 
-This script was inspired by Dr. Dror Walter's work on topic modeling in communication research, especially the ANTMN approach to news frame analysis (Walter & Ophir, 2019). It is an independent Python implementation and does not reuse ANTMN code.
+This script is adapted from topic-modeling teaching code by Dr. Dror Walter (Georgia State University), from whom the author learned the method. The author adapted it to the data and settings of the Parasocial Shielding chapter and added the command-line options. For Walter's own published topic-modeling methods, see Walter and Ophir (2019).
 
 ## References
 

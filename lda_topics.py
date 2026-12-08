@@ -1,6 +1,7 @@
 """
 LDA Topic Modeling for Audience Narrative Discovery
 Author: Ryan J. Gautreaux (ORCID 0000-0002-2804-4668)
+Adapted from topic-modeling teaching code by Dr. Dror Walter (Georgia State University).
 Affiliation: Georgia State University
 Input: a CSV of posts (see README). License: MIT.
 Usage: python lda_topics.py posts.csv [--text-column text] [--topics 4]
